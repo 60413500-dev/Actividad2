@@ -1,1 +1,1 @@
-# Actividad2
+# Actividad de laboratorio
